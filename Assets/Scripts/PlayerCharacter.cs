@@ -81,7 +81,7 @@ public class PlayerCharacter : MonoBehaviour
     {
         x *= Time.deltaTime * moveSpeed;
         z *= Time.deltaTime * moveSpeed;
-        rigid.angularVelocity = new Vector3(x, rigid.angularVelocity.y, z);
+        rigid.linearVelocity = new Vector3(x, rigid.linearVelocity.y, z);
     }
 
     // 移动位置限制方法
