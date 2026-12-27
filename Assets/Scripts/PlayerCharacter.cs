@@ -18,6 +18,22 @@ public class PlayerCharacter : MonoBehaviour
     // 声明一个涉嫌照射层，让射线只能照射到地面
     public LayerMask layer;
 
+    // 伸缩技能是否激活
+    public bool stretching;
+
+    // 判断伸缩的方向，初始为伸展方向
+    bool stretch = true;
+
+    // 最大伸缩距离
+    public float maxLength;
+
+    // 伸缩速度
+    public float pullSpeed;
+
+    // 声明变量获取箱子（方块）
+    Transform box;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -46,6 +62,18 @@ public class PlayerCharacter : MonoBehaviour
     void Update()
     {
 
+    }
+
+    // 有物体进入触发器
+    void OnTriggerEnter(Collider other)
+    {
+        // 如果空着手伸长手臂时碰到箱子，则获取它
+        // 之后我们将创建一个box的脚本病机拿起挂载箱子上
+        // 这里根据物体上是否有box脚本来判断该物体是否为箱子
+        if (!box && stretching && other.GetComponent<Box>())
+        {
+            box = other.transform;
+        }
     }
 
     // 移动方法
@@ -92,11 +120,70 @@ public class PlayerCharacter : MonoBehaviour
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
         // 声明照射点
         RaycastHit hit;
-        if(Physics.Raycast(ray, out hit, 100, layer))
+        if (Physics.Raycast(ray, out hit, 100, layer))
         {
             Debug.DrawLine(Camera.main.transform.position, hit.point, Color.red);
             Vector3 lookTarget = new Vector3(hit.point.x, body.position.y, hit.point.z);
             body.LookAt(lookTarget);
+        }
+    }
+
+    // 手臂伸缩方法
+    public void Pull()
+    {
+        if (stretching)
+        {
+            // 激活伸缩技能后，手臂伸长，达到最大长度时缩回
+            Vector3 scale = hand.localScale;
+            if (stretch)
+            {
+                scale.z += Time.deltaTime * pullSpeed;
+            }
+            else
+            {
+                scale.z -= Time.deltaTime * pullSpeed;
+            }
+            // 手臂缩回至原有长度，恢复原样，停止伸缩技能
+            if(scale.z <= 1)
+            {
+                scale.z = 1;
+                stretching = false;
+            }
+            // 手臂从初始状态往前伸长，达到最大长度时缩回
+            if(scale.z == 1)
+            {
+                stretch = true;
+            }
+            else if(scale.z >= maxLength)
+            {
+                hand.localScale = scale;
+            }
+        }
+    }
+
+    // 拿起箱子
+    public void PickUp()
+    {
+        // 如果获取了箱子，则手臂立即缩回，让箱子上的物体跟随手臂移动
+        if (box)
+        {
+            stretch = false;
+            box.parent = body;
+            // 让被拿取的箱子来到机器人的身体前方，并和其保持同一方向
+            Vector3 pos = body.position + body.forward * 2;
+            box.position = Vector3.MoveTowards(box.position, pos, Time.deltaTime * pullSpeed);
+            box.rotation = Quaternion.Lerp(box.rotation, body.rotation, Time.deltaTime * 5);
+        }
+    }
+
+    // 放下箱子
+    public void PutDown()
+    {
+        // 如果机器人手上有箱子，则解除父子关系，让box为空
+        if (box)
+        {
+            box.SetParent(null);
+            box = null;
         }
     }
 
