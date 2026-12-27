@@ -79,9 +79,7 @@ public class PlayerCharacter : MonoBehaviour
     // 移动方法
     public void Move(float x, float z)
     {
-        x *= Time.deltaTime * moveSpeed;
-        z *= Time.deltaTime * moveSpeed;
-        rigid.linearVelocity = new Vector3(x, rigid.linearVelocity.y, z);
+        rigid.linearVelocity = new Vector3(x * moveSpeed, rigid.linearVelocity.y, z * moveSpeed);
     }
 
     // 移动位置限制方法
@@ -156,8 +154,9 @@ public class PlayerCharacter : MonoBehaviour
             }
             else if(scale.z >= maxLength)
             {
-                hand.localScale = scale;
+                stretch = false;
             }
+            hand.localScale = scale;
         }
     }
 
