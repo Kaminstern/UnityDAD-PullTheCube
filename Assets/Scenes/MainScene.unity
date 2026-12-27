@@ -848,6 +848,7 @@ GameObject:
   - component: {fileID: 440321532}
   - component: {fileID: 440321531}
   - component: {fileID: 440321530}
+  - component: {fileID: 440321533}
   m_Layer: 0
   m_Name: Cylinder
   m_TagString: Untagged
@@ -950,6 +951,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 440321528}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &440321533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 440321528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b620bc26dce51db4ea6c6817a3824a35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lampstandard
+  para: 3
+  isBright: 0
 --- !u!1 &727085714
 GameObject:
   m_ObjectHideFlags: 0
@@ -2124,6 +2139,7 @@ GameObject:
   - component: {fileID: 1488515799}
   - component: {fileID: 1488515798}
   - component: {fileID: 1488515797}
+  - component: {fileID: 1488515800}
   m_Layer: 0
   m_Name: Cylinder
   m_TagString: Untagged
@@ -2226,6 +2242,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1488515795}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1488515800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1488515795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b620bc26dce51db4ea6c6817a3824a35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lampstandard
+  para: 1
+  isBright: 0
 --- !u!1 &1606445723
 GameObject:
   m_ObjectHideFlags: 0
@@ -2238,6 +2268,7 @@ GameObject:
   - component: {fileID: 1606445727}
   - component: {fileID: 1606445726}
   - component: {fileID: 1606445725}
+  - component: {fileID: 1606445728}
   m_Layer: 0
   m_Name: Cylinder
   m_TagString: Untagged
@@ -2340,6 +2371,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1606445723}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1606445728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1606445723}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b620bc26dce51db4ea6c6817a3824a35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lampstandard
+  para: 2
+  isBright: 0
 --- !u!1 &1635330924
 GameObject:
   m_ObjectHideFlags: 0
@@ -2352,6 +2397,7 @@ GameObject:
   - component: {fileID: 1635330928}
   - component: {fileID: 1635330927}
   - component: {fileID: 1635330926}
+  - component: {fileID: 1635330929}
   m_Layer: 0
   m_Name: Cylinder
   m_TagString: Untagged
@@ -2454,6 +2500,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1635330924}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1635330929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1635330924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b620bc26dce51db4ea6c6817a3824a35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lampstandard
+  para: 0
+  isBright: 0
 --- !u!1 &1720356703
 GameObject:
   m_ObjectHideFlags: 0
