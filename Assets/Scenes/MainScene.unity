@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 14190676}
   - component: {fileID: 14190677}
+  - component: {fileID: 14190678}
   m_Layer: 0
   m_Name: LightManage
   m_TagString: Untagged
@@ -176,6 +177,20 @@ CapsuleCollider:
   m_Height: 1
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &14190678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14190675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f7c05a8c775bf8439ea2d3defcc1866, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightManager
+  lights: []
+  againButton: {fileID: 204799671}
 --- !u!1 &74506221
 GameObject:
   m_ObjectHideFlags: 0
@@ -1087,6 +1102,7 @@ GameObject:
   m_Component:
   - component: {fileID: 745985242}
   - component: {fileID: 745985241}
+  - component: {fileID: 745985243}
   m_Layer: 0
   m_Name: LightManage (1)
   m_TagString: Untagged
@@ -1134,6 +1150,20 @@ Transform:
   - {fileID: 1488515796}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &745985243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 745985240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f7c05a8c775bf8439ea2d3defcc1866, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightManager
+  lights: []
+  againButton: {fileID: 204799671}
 --- !u!1 &771230115
 GameObject:
   m_ObjectHideFlags: 0
@@ -1335,6 +1365,7 @@ GameObject:
   m_Component:
   - component: {fileID: 981747038}
   - component: {fileID: 981747037}
+  - component: {fileID: 981747039}
   m_Layer: 0
   m_Name: LightManage (3)
   m_TagString: Untagged
@@ -1382,6 +1413,20 @@ Transform:
   - {fileID: 440321529}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &981747039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 981747036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f7c05a8c775bf8439ea2d3defcc1866, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightManager
+  lights: []
+  againButton: {fileID: 204799671}
 --- !u!1 &1198942604
 GameObject:
   m_ObjectHideFlags: 0
@@ -1392,6 +1437,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1198942606}
   - component: {fileID: 1198942605}
+  - component: {fileID: 1198942607}
   m_Layer: 0
   m_Name: LightManage (2)
   m_TagString: Untagged
@@ -1439,6 +1485,20 @@ Transform:
   - {fileID: 1606445724}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1198942607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1198942604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f7c05a8c775bf8439ea2d3defcc1866, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightManager
+  lights: []
+  againButton: {fileID: 204799671}
 --- !u!1 &1205306927
 GameObject:
   m_ObjectHideFlags: 0
