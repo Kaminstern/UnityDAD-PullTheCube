@@ -1736,6 +1736,7 @@ GameObject:
   - component: {fileID: 1227100140}
   - component: {fileID: 1227100139}
   - component: {fileID: 1227100143}
+  - component: {fileID: 1227100144}
   m_Layer: 0
   m_Name: MoveCube
   m_TagString: Untagged
@@ -1863,6 +1864,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1227100144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227100138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8855227dcf817d940a6866894eab37c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Box
+  para: 0
+  moveSpeed: 5
+  rotateSpeed: 200
 --- !u!1 &1283495105
 GameObject:
   m_ObjectHideFlags: 0
@@ -1876,6 +1892,7 @@ GameObject:
   - component: {fileID: 1283495108}
   - component: {fileID: 1283495107}
   - component: {fileID: 1283495106}
+  - component: {fileID: 1283495111}
   m_Layer: 0
   m_Name: MoveCube (2)
   m_TagString: Untagged
@@ -2003,6 +2020,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1283495111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1283495105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8855227dcf817d940a6866894eab37c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Box
+  para: 2
+  moveSpeed: 5
+  rotateSpeed: 200
 --- !u!1 &1423544777
 GameObject:
   m_ObjectHideFlags: 0
@@ -2587,6 +2619,7 @@ GameObject:
   - component: {fileID: 1720356706}
   - component: {fileID: 1720356705}
   - component: {fileID: 1720356704}
+  - component: {fileID: 1720356709}
   m_Layer: 0
   m_Name: MoveCube (3)
   m_TagString: Untagged
@@ -2714,6 +2747,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1720356709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720356703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8855227dcf817d940a6866894eab37c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Box
+  para: 3
+  moveSpeed: 5
+  rotateSpeed: 200
 --- !u!1 &1884381722
 GameObject:
   m_ObjectHideFlags: 0
@@ -2727,6 +2775,7 @@ GameObject:
   - component: {fileID: 1884381725}
   - component: {fileID: 1884381724}
   - component: {fileID: 1884381723}
+  - component: {fileID: 1884381728}
   m_Layer: 0
   m_Name: MoveCube (1)
   m_TagString: Untagged
@@ -2854,6 +2903,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1884381728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884381722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8855227dcf817d940a6866894eab37c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Box
+  para: 1
+  moveSpeed: 5
+  rotateSpeed: 200
 --- !u!1 &1914290025
 GameObject:
   m_ObjectHideFlags: 0
