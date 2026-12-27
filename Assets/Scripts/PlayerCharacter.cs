@@ -142,17 +142,17 @@ public class PlayerCharacter : MonoBehaviour
                 scale.z -= Time.deltaTime * pullSpeed;
             }
             // 手臂缩回至原有长度，恢复原样，停止伸缩技能
-            if(scale.z <= 1)
+            if (scale.z <= 1)
             {
                 scale.z = 1;
                 stretching = false;
             }
             // 手臂从初始状态往前伸长，达到最大长度时缩回
-            if(scale.z == 1)
+            if (scale.z == 1)
             {
                 stretch = true;
             }
-            else if(scale.z >= maxLength)
+            else if (scale.z >= maxLength)
             {
                 stretch = false;
             }

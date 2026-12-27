@@ -28,7 +28,7 @@ public class Lampstandard : MonoBehaviour
         // 如果进入的方块颜色和灯柱自身拥有的颜色相同，则亮灯
         if (other.GetComponent<MeshRenderer>().material.color == color)
         {
-            isBright = false;
+            isBright = true;
             material.color = color;
         }
     }
